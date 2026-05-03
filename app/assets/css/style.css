@@ -1,0 +1,193 @@
+/* HERO */
+.hero {
+  @apply max-w-[1100px] px-8 sm:px-12 pt-10 pb-16 mx-auto;
+}
+
+.hero-badge {
+  @apply inline-flex items-center gap-2 bg-amber-dim border border-amber/30 px-3.5 py-1.5 rounded-full text-xs text-amber font-medium mb-[1.8rem] tracking-[0.3px];
+}
+
+.hero-badge::before {
+  @apply content-[''] w-[7px] h-[7px] bg-amber rounded-full animate-pulse-badge;
+}
+
+.hero h1 {
+  @apply font-serif text-[clamp(2.8rem,5vw,4.2rem)] leading-[1.1] tracking-[-2px] mb-[1.2rem] text-text-primary;
+}
+
+.hero h1 em {
+  @apply italic text-amber;
+}
+
+.hero p {
+  @apply text-base text-text-secondary leading-[1.7] max-w-[520px] mb-10 font-light;
+}
+
+/* MODE TOGGLE */
+.mode-toggle {
+  @apply inline-flex bg-surface border border-border rounded-md p-1 mb-6 gap-1;
+}
+
+.mode-btn {
+  @apply px-6 py-2.5 rounded-[9px] border border-transparent bg-transparent font-sora text-[13px] font-medium text-text-muted cursor-pointer transition-all duration-250 flex items-center gap-2;
+}
+
+.mode-btn.active {
+  @apply bg-card text-text-primary border-border-hover;
+}
+
+.mode-btn.active .mode-icon {
+  @apply text-amber;
+}
+
+.mode-icon {
+  @apply text-[15px];
+}
+
+/* SEARCH PANEL */
+.search-panel {
+  @apply bg-surface border border-border rounded-lg p-6 grid gap-4 relative overflow-hidden;
+}
+
+.search-panel::before {
+  @apply content-[''] absolute -top-10 -right-10 w-[200px] h-[200px] bg-[radial-gradient(circle,var(--color-amber-glow)_0%,transparent_70%)] pointer-events-none;
+}
+
+.search-row {
+  @apply flex flex-wrap gap-3 items-end;
+}
+
+.field-group {
+  @apply flex flex-col gap-1.5 flex-[1_1_220px];
+}
+
+.field-label {
+  @apply text-[11px] font-semibold text-text-muted tracking-[0.8px] uppercase;
+}
+
+.field-input {
+  @apply bg-card border border-border rounded-sm px-3.5 py-2 font-sora text-sm text-text-primary outline-none transition-all duration-200 flex-1;
+}
+
+.field-input:focus {
+  @apply border-amber shadow-[0_0_0_3px_var(--color-amber-dim)];
+}
+
+.field-input::placeholder {
+  @apply text-text-muted;
+}
+
+.field-input option {
+  @apply bg-card text-text-primary;
+}
+
+.search-btn {
+  @apply bg-amber border-none text-bg px-7 py-2 rounded-sm font-sora text-sm font-semibold cursor-pointer whitespace-nowrap transition-all duration-200 flex items-center gap-2 flex-[1_1_220px];
+}
+
+.search-btn:hover {
+  @apply bg-[#fdb340] -translate-y-px;
+}
+
+.search-btn:active {
+  @apply translate-y-0;
+}
+
+/* SKILLS TAGS ROW */
+.skills-row {
+  @apply flex items-center gap-2.5 flex-wrap;
+}
+
+.skills-label {
+  @apply text-xs text-text-muted whitespace-nowrap font-medium;
+}
+
+.skill-tag {
+  @apply px-[13px] py-[5px] rounded-full text-xs font-medium border border-border text-text-secondary bg-transparent cursor-pointer transition-all duration-200 font-sora;
+}
+
+.skill-tag:hover,
+.skill-tag.active {
+  @apply bg-amber-dim border-amber/40 text-amber;
+}
+
+/* RESULTS SECTION */
+.results-section {
+  @apply max-w-[1100px] px-8 sm:px-12 pt-10 pb-16 mx-auto;
+}
+
+.results-header {
+  @apply flex flex-wrap justify-between items-center mb-6;
+}
+
+.results-title {
+  @apply text-sm text-text-secondary;
+}
+
+.results-title strong {
+  @apply text-text-primary font-semibold;
+}
+
+.results-sort {
+  @apply flex gap-2 items-center;
+}
+
+.sort-label {
+  @apply text-xs text-text-muted;
+}
+
+.sort-select {
+  @apply bg-surface border border-border rounded-sm px-3 py-1.5 font-sora text-xs text-text-secondary cursor-pointer outline-none;
+}
+
+/* JOB CARDS GRID */
+.jobs-grid {
+  @apply grid grid-cols-[repeat(auto-fit,minmax(325px,1fr))] gap-4;
+}
+
+/* STATS ROW */
+.stats-row {
+  @apply grid grid-cols-[repeat(auto-fit,minmax(250px,1fr))] gap-4 max-w-[1100px] my-8 mx-auto px-8 sm:px-12;
+}
+
+.stat-card {
+  @apply bg-surface border border-border rounded-md px-6 py-[1.2rem] flex flex-col gap-1;
+}
+
+.stat-number {
+  @apply font-serif text-[2rem] text-text-primary tracking-[-1px];
+}
+
+.stat-number span {
+  @apply text-amber;
+}
+
+.stat-desc {
+  @apply text-[13px] text-text-muted font-normal;
+}
+
+/* PAGINATION */
+.pagination {
+  @apply flex justify-center gap-2 pt-8;
+}
+
+.page-btn {
+  @apply w-9 h-9 rounded-sm border border-border bg-transparent font-sora text-[13px] text-text-secondary cursor-pointer flex items-center justify-center transition-all duration-200;
+}
+
+.page-btn.active {
+  @apply bg-amber border-amber text-bg font-bold;
+}
+
+.page-btn:disabled {
+  @apply cursor-not-allowed;
+}
+
+.page-btn:hover:not(.active, :disabled) {
+  @apply border-border-hover text-text-primary;
+}
+
+/* FOOTER */
+footer {
+  @apply border-t border-border text-center text-[13px] text-text-muted px-8 sm:px-12 py-8 mx-auto;
+}
